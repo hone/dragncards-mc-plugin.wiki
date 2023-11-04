@@ -12,6 +12,8 @@ DragnCards 2.0 is also in beta, which requires a different account from the main
 1. Click on "Marvel Champions: The Card Game"
 1. Click one of the rooms below or click on "Create Room". Choose "Public" if you want the room to be listed as an open lobby.
 
+Once in a lobby, see [How to Play](How-to-Play).
+
 ## Known Issues
 
 * [Scenario Setup](https://github.com/hone/dragncards-mc-plugin/issues/40)

@@ -6,7 +6,7 @@ RR16: "Appendix II: Setup".
     1. For prebuilt starter decks, use `Menu > Load > Load prebuilt deck > Hero Precons`.
     2. For custom decks from MarvelCDB, use `Menu > Load > Load via URL`.
     3. This will add the loaded hero's obligation into the encounter deck.
-    4. Set the player count with `Menu > Number of players`. If you are multi-handing, you will alternate using the `Get Up` and `Sit` buttons in the top bar to simulate multiple players. For example, set the player count to 2 then, to load the second player's hero deck, `Get Up` from the player 1 seat and `Sit` at the player 2 seat, then load a second hero deck as above.
+    4. Set the player count with `Menu > Number of players`. If you are multi-handing, you will use the `Sit` button in the top bar to simulate multiple players. For example, set the player count to 2 then, to load the second player's hero deck, `Sit` at the player 2 seat and load a hero deck as above.
 2. **Set Hit Points.**
     1. This is automatically done by DragnCards after loading your hero deck.
     2. Your hit points are represented as a number next to the red circle in the top bar.

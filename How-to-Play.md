@@ -94,4 +94,5 @@ You can move to the previous/next game step using the `Up` and `Down` arrow keys
             1. _If the identity is in hero form, the villain initiates an attack (RR: "Attack (Enemy Activation)")._
                 1. `TODO`
             2. _If the identity is in alter-ego form, the villain initiates a scheme (RR: "Scheme (Enemy Activation)")._
+                1. `TODO`
         2. _Each minion engaged with the player activates against them, in the order of that player's choice._

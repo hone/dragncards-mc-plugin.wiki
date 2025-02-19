@@ -62,7 +62,7 @@ RR16: “Overview: Round Overview”
 You can move to the previous/next game step using the `Up` and `Down` arrow keys.
 
 1. **[0.0] Beginning of Round**
-    1. This is a custom DragnCards game step that advances the round counter.
+    1. This is a custom DragnCards game step that signals the beginning of the round.
     2. The initial game round will always be round 0, to account for the initial setup's mulligan.
         1. To start the game's first Player Phase in round 1, use hotkey `Shift + V`.
 2. **[1.0] Player Phase (RR16: "Player Phase")**
@@ -121,3 +121,5 @@ encounter deck._
     6. **[2.6]** _Any effects that last "until the end of the [villain] phase" or "until the end of the round" end._
     7. **[2.7]** _Resolve any "when/after the [villain] phase ends" or "when/after the round ends" effects._
     8. To set the next first player, end the villain phase, and start the next round, use hotkey `Shift-V`.
+1. **[0.1] End of Round**
+    1. This is a custom DragnCards game step that signals the end of the round.

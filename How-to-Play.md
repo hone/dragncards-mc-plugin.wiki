@@ -1,6 +1,6 @@
 # Setup
 
-RR: "Appendix II: Setup".
+RR16: "Appendix II: Setup".
 
 1. **Select Identities.**
     1. For prebuilt starter decks, use `Menu > Load > Load prebuilt deck > Hero Precons`.
@@ -57,7 +57,7 @@ RR: "Appendix II: Setup".
 
 # Round Overview
 
-RR: “Overview: Round Overview”
+RR16: “Overview: Round Overview”
 
 You can move to the previous/next game step using the `Up` and `Down` arrow keys.
 
@@ -65,15 +65,15 @@ You can move to the previous/next game step using the `Up` and `Down` arrow keys
     1. This is a custom DragnCards game step that advances the round counter.
     2. The initial game round will always be round 0, to account for the initial setup's mulligan.
         1. To start the game's first Player Phase in round 1, use hotkey `Shift + V`.
-2. **[1.0] Player Phase (RR: "Player Phase")**
-    1. **[1.1] Player Turn (RR: "Player Turn"):** _**Change form** from hero to alter-ego, or from alter-ego to hero (may only be performed once each turn). **Play** an ally, upgrade, support, or player side scheme card from hand. **Use** their alter-ego's basic recovery (if in alter-ego form) or their hero's basic attack or thwart power (if in hero form). **Use** an ally card they control in play to attack an enemy or thwart a scheme. **Trigger** an "**Action**" ability on a card in play they control, an encounter card in play, any card in play with text that allows that player to trigger its action ability, an event card in their hand (by playing that event). If the action ability is preceded by "Hero" or "Alter-Ego", the player must be in the specified form in order to trigger the ability. **Ask** another player to trigger any "Action" ability that player could trigger on their own turn._
+2. **[1.0] Player Phase (RR16: "Player Phase")**
+    1. **[1.1] Player Turn (RR16: "Player Turn"):** _**Change form** from hero to alter-ego, or from alter-ego to hero (may only be performed once each turn). **Play** an ally, upgrade, support, or player side scheme card from hand. **Use** their alter-ego's basic recovery (if in alter-ego form) or their hero's basic attack or thwart power (if in hero form). **Use** an ally card they control in play to attack an enemy or thwart a scheme. **Trigger** an "**Action**" ability on a card in play they control, an encounter card in play, any card in play with text that allows that player to trigger its action ability, an event card in their hand (by playing that event). If the action ability is preceded by "Hero" or "Alter-Ego", the player must be in the specified form in order to trigger the ability. **Ask** another player to trigger any "Action" ability that player could trigger on their own turn._
         1. To **change form**, hover over your hero and use hotkey `F`.
         2. To discard a card, hover over it and use hotkey `X`.
         3. To **play** a card, drag it from your hand to the play area.
         4. To exhaust and/or ready a card, use hotkey `A`.
         5. To ready a card only, use hotkey `R`.
         6. To see a list of Token Hotkeys, and all other hotkeys, hold `<tab>`.
-    2. **[1.2] End of Player Phase (RR: "End of Player Phase")**
+    2. **[1.2] End of Player Phase (RR16: "End of Player Phase")**
         1. _In player order, each player may discard any number of cards from their hand, and must discard down to their hand size if they have more cards than their hand size._
             1. To discard a card, hover over it and use hotkey `X`.
         2. _Each player simultaneously draws up to their hand size._
@@ -86,14 +86,14 @@ You can move to the previous/next game step using the `Up` and `Down` arrow keys
             1. (End of player phase) DragnCards will automatically draw up to hand size.
             2. (End of player phase) DragnCards will automatically ready all of your cards.
             3. (Villain phase 2.1) DragnCards will automatically place threat on the main scheme.
-3. **[2.0] Villain Phase (RR: “Villain Phase”)**
+3. **[2.0] Villain Phase (RR16: “Villain Phase”)**
     1. **[2.1]** _Place the amount of threat indicated in the main scheme's acceleration field onto that scheme. If any acceleration icons or tokens are active, additional threat equal to the number of such icons and tokens is also placed at this time._
         1. If you used hotkey `Shift + P` to end the player phase, DragnCards automated this step.
     2. **[2.2]** _In player order, each player resolves the following:_
-        1. _The villain activates against the player. (RR: "Activation")_
-            1. _If the identity is in hero form, the villain initiates an attack (RR: "Attack (Enemy Activation)")._
+        1. _The villain activates against the player. (RR16: "Activation")_
+            1. _If the identity is in hero form, the villain initiates an attack (RR16: "Attack (Enemy Activation)")._
                 1. `TODO`
-            2. _If the identity is in alter-ego form, the villain initiates a scheme (RR: "Scheme (Enemy Activation)")._
+            2. _If the identity is in alter-ego form, the villain initiates a scheme (RR16: "Scheme (Enemy Activation)")._
                 1. _If a villain, or a minion with the villainous keyword, is scheming, give it one facedown boost card from the
 encounter deck._
                     1. To give a facedown boost card from the encounter deck, use hotkey `B`.

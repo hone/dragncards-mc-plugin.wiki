@@ -80,8 +80,8 @@ You can move to the previous/next game step using the `Up` and `Down` arrow keys
             1. To automatically draw up to hand size, use hotkey `Shift + D`.
         3. _Each player simultaneously readies all of their cards._
             1. To automatically ready all your cards, use hotkey `Shift + R`.
-        4. _Any effects that last “until the end of the [player] phase” end._
-        5. _Resolve any “when/after the [player] phase ends” effects._
+        4. _Any effects that last "until the end of the [player] phase" end._
+        5. _Resolve any "when/after the [player] phase ends" effects._
         6. Or, to automate parts of this process, use hotkey `Shift + P`.
             1. (End of player phase) DragnCards will automatically draw up to hand size.
             2. (End of player phase) DragnCards will automatically ready all of your cards.
@@ -113,4 +113,8 @@ encounter deck._
             3. You can deal these cards faceup with hotkeys `Shift-K` or `Shift-L`.
         4. If you are multi-handing, you will need to `Sit` in each seat before dealing an encounter card to a player.
     4. **[2.4]** _The first player reveals each of their encounter cards, one card at a time in the order in which they were dealt, resolving each card based on its card type. Each player repeats this process in player order, until no dealt encounter cards remain._
+        1. To flip a card, hover over it and use hotkey `F`.
+    5. **[2.5]** _Pass the first player token to the next clockwise player._
         1. `TODO`
+    6. **[2.6]** _Any effects that last "until the end of the [villain] phase" or "until the end of the round" end._
+    7. **[2.7]** _Resolve any "when/after the [villain] phase ends" or "when/after the round ends" effects._

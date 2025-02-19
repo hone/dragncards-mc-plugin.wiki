@@ -62,39 +62,39 @@ RR: "Appendix II: Setup".
 
 RR: “Overview: Round Overview”
 
-You can move to the previous/next game step using the Up/Down arrow keys.
+You can move to the previous/next game step using the `Up` and `Down` arrow keys.
 
-1. [0.0] Beginning of Round
+1. **[0.0] Beginning of Round**
     1. This is a custom DragnCards game step that advances the round counter.
     2. The initial game round will always be round 0, to account for the initial setup's mulligan.
-        1. To start the game's first Player Phase in round 1, use hotkey “Shift + V”.
-2. [1.0] Player Phase (RR: “Player Phase”)
-    1. [1.1] Player Turn (RR: “Player Turn”): Change form from hero to alter-ego, or from alter-ego to hero (may only be performed once each turn). Play an ally, upgrade, support, or player side scheme card from hand. Use their alter-ego's basic recovery (if in alter-ego form) or their hero's basic attack or thwart power (if in hero form). Use an ally card they control in play to attack an enemy or thwart a scheme. Trigger an “Action” ability on a card in play they control, an encounter card in play, any card in play with text that allows that player to trigger its action ability, an event card in their hand (by playing that event). If the action ability is preceded by “Hero” or “Alter-Ego”, the player must be in the specified form in order to trigger the ability. Ask another player to trigger any “Action” ability that player could trigger on their own turn.
-        1. To change form, hover over your hero and use hotkey “F”.
-        2. To discard a card, hover over the card and use hotkey “X”.
-        3. To play a card, drag it from your hand to the play area.
-        4. To exhaust and/or ready a card, use hotkey “A”.
-        5. To ready a card only, use hotkey “R”.
-        6. To see a list of Token Hotkeys, and all other hotkeys, hold <tab>.
-    2. [1.2] End of Player Phase (RR: “End of Player Phase”)
-        1. In player order, each player may discard any number of cards from their hand, and must discard down to their hand size if they have more cards than their hand size.
-            1. To discard a card, hover over a card and use hotkey “X”.
-        2. Each player simultaneously draws up to their hand size.
-            1. Hotkey “Shift + D” to automatically draw up to hand size.
-        3. Each player simultaneously readies all of their cards.
-            1. Hotkey “Shift + R” to automatically ready all your cards.
-        4. Any effects that last “until the end of the [player] phase” end.
-        5. Resolve any “when/after the [player] phase ends” effects.
-        6. Or, to automate parts of this process, use hotkey “Shift + P”.
+        1. To start the game's first Player Phase in round 1, use hotkey `Shift + V`.
+2. **[1.0] Player Phase (RR: "Player Phase")**
+    1. **[1.1] Player Turn (RR: "Player Turn"):** _**Change form** from hero to alter-ego, or from alter-ego to hero (may only be performed once each turn). **Play** an ally, upgrade, support, or player side scheme card from hand. **Use** their alter-ego's basic recovery (if in alter-ego form) or their hero's basic attack or thwart power (if in hero form). **Use** an ally card they control in play to attack an enemy or thwart a scheme. **Trigger** an "**Action**" ability on a card in play they control, an encounter card in play, any card in play with text that allows that player to trigger its action ability, an event card in their hand (by playing that event). If the action ability is preceded by "Hero" or "Alter-Ego", the player must be in the specified form in order to trigger the ability. **Ask** another player to trigger any "Action" ability that player could trigger on their own turn._
+        1. To **change form**, hover over your hero and use hotkey `F`.
+        2. To discard a card, hover over the card and use hotkey `X`.
+        3. To **play** a card, drag it from your hand to the play area.
+        4. To exhaust and/or ready a card, use hotkey `A`.
+        5. To ready a card only, use hotkey `R`.
+        6. To see a list of Token Hotkeys, and all other hotkeys, hold `<tab>`.
+    2. **[1.2] End of Player Phase (RR: "End of Player Phase")**
+        1. _In player order, each player may discard any number of cards from their hand, and must discard down to their hand size if they have more cards than their hand size._
+            1. To discard a card, hover over a card and use hotkey `X`.
+        2. _Each player simultaneously draws up to their hand size._
+            1. Hotkey `Shift + D` to automatically draw up to hand size.
+        3. _Each player simultaneously readies all of their cards._
+            1. Hotkey `Shift + R` to automatically ready all your cards.
+        4. _Any effects that last “until the end of the [player] phase” end._
+        5. _Resolve any “when/after the [player] phase ends” effects._
+        6. Or, to automate parts of this process, use hotkey `Shift + P`.
             1. (End of player phase) DragnCards will automatically draw up to hand size.
             2. (End of player phase) DragnCards will automatically ready all of your cards.
             3. (Villain phase 2.1) DragnCards will automatically place threat on the main scheme.
-3. [2.0] Villain Phase (RR: “Villain Phase”)
-    1. [2.1] Place the amount of threat indicated in the main scheme's acceleration field onto that scheme. If any acceleration icons or tokens are active, additional threat equal to the number of such icons and tokens is also placed at this time.
-        1. If you used hotkey “Shift + P” to end the player phase, DragnCards automated this step.
-    2. [2.2] In player order, each player resolves the following:
-        1. The villain activates against the player. (RR: “Activation”)
-            1. If the identity is in hero form, the villain initiates an attack (RR: “Attack (Enemy Activation)”.
+3. **[2.0] Villain Phase (RR: “Villain Phase”)**
+    1. **[2.1]** _Place the amount of threat indicated in the main scheme's acceleration field onto that scheme. If any acceleration icons or tokens are active, additional threat equal to the number of such icons and tokens is also placed at this time._
+        1. If you used hotkey `Shift + P` to end the player phase, DragnCards automated this step.
+    2. **[2.2]** _In player order, each player resolves the following:_
+        1. _The villain activates against the player. (RR: "Activation")_
+            1. _If the identity is in hero form, the villain initiates an attack (RR: "Attack (Enemy Activation)")._
                 1. 
-            2. If the identity is in alter-ego form, the villain initiates a scheme (RR: “Scheme (Enemy Activation”).
-        2. Each minion engaged with the player activates against them, in the order of that player's choice.
+            2. _If the identity is in alter-ego form, the villain initiates a scheme (RR: "Scheme (Enemy Activation)")._
+        2. _Each minion engaged with the player activates against them, in the order of that player's choice._

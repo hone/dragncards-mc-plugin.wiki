@@ -5,8 +5,8 @@
 1. **Select Identities.**
     1. For prebuilt starter decks, use `Menu > Load > Load prebuilt deck > Hero Precons`.
     2. For custom decks from MarvelCDB, use `Menu > Load > Load via URL`.
-    3. This will add the loaded hero’s obligation into the encounter deck.
-    4. Set the player count with `Menu > Number of players`. If you are multi-handing, you will alternate using the `Get Up` and `Sit` buttons in the top bar to simulate multiple players. For example, set the player count to 2 then, to load the second player’s hero deck, `Get Up` from the player 1 seat and `Sit` at the player 2 seat, then load a second hero deck as above.
+    3. This will add the loaded hero's obligation into the encounter deck.
+    4. Set the player count with `Menu > Number of players`. If you are multi-handing, you will alternate using the `Get Up` and `Sit` buttons in the top bar to simulate multiple players. For example, set the player count to 2 then, to load the second player's hero deck, `Get Up` from the player 1 seat and `Sit` at the player 2 seat, then load a second hero deck as above.
 2. **Set Hit Points.**
     1. This is automatically done by DragnCards after loading your hero deck.
     2. Your hit points are represented as a number next to the red circle in the top bar.
@@ -20,7 +20,7 @@
     2. To view this area, click the `NEM` button to the right of the log.
 6. **Shuffle Player Decks.**
     1. When loading a hero deck, this is done automatically by DragnCards.
-    2. To shuffle manually, click the player deck’s bars menu and choose `Shuffle`.
+    2. To shuffle manually, click the player deck's bar menu (<img src="https://upload.wikimedia.org/wikipedia/commons/1/1c/Octicons-three-bars.svg" width="10">) and choose `Shuffle`.
 7. Collect Tokens and Status Cards.
     1. In DragnCards, these are handled with Token Hotkeys.
     2. To see a list of Token Hotkeys, and all other hotkeys, hold <tab>.
@@ -32,13 +32,13 @@
         2. Decide if you want to “Automatically Load Required Modular Sets”.
         3. Decide if you want to “Automatically Load Recommended Modular Sets”.
     3. To load a scenario, use Menu > Load > Load prebuilt deck.
-        1. “The Wrecking Crew”’s multi-villain setup is not possible within DragnCards.
-9. Set the Villain’s Hit Points.
+        1. “The Wrecking Crew”'s multi-villain setup is not possible within DragnCards.
+9. Set the Villain's Hit Points.
     1. This is automatically done by DragnCards after loading the scenario.
     2. Villain Hit Points are displayed next to the red circle in the top bar.
 10. Create the Encounter Deck.
     1. Depending on player preferences (see “Select Scenario”, above), this might already be done.
-    2. If you’ve disabled any set loading, add them manually via Menu > Load > Load prebuilt deck.
+    2. If you've disabled any set loading, add them manually via Menu > Load > Load prebuilt deck.
 11. Put Setup Cards Into Play.
     1. ???
 12. Resolve Scenario Setup and When Revealed Abilities.
@@ -52,7 +52,7 @@
     1. To discard a card, hover over it and use hotkey “X”.
     2. Hotkey “Shift + D” to automatically draw up to hand size.
 16. Resolve Character Setup Abilities.
-    1. You’ll need to do these steps manually.
+    1. You'll need to do these steps manually.
     2. Save the game with hotkey “Ctrl + S”.
 
 
@@ -61,10 +61,10 @@ You can move to the previous/next game step using the Up/Down arrow keys.
 
 1. [0.0] Beginning of Round
     1. This is a custom DragnCards game step that advances the round counter.
-    2. The initial game round will always be round 0, to account for the initial setup’s mulligan.
-        1. To start the game’s first Player Phase in round 1, use hotkey “Shift + V”.
+    2. The initial game round will always be round 0, to account for the initial setup's mulligan.
+        1. To start the game's first Player Phase in round 1, use hotkey “Shift + V”.
 2. [1.0] Player Phase (RR: “Player Phase”)
-    1. [1.1] Player Turn (RR: “Player Turn”): Change form from hero to alter-ego, or from alter-ego to hero (may only be performed once each turn). Play an ally, upgrade, support, or player side scheme card from hand. Use their alter-ego’s basic recovery (if in alter-ego form) or their hero’s basic attack or thwart power (if in hero form). Use an ally card they control in play to attack an enemy or thwart a scheme. Trigger an “Action” ability on a card in play they control, an encounter card in play, any card in play with text that allows that player to trigger its action ability, an event card in their hand (by playing that event). If the action ability is preceded by “Hero” or “Alter-Ego”, the player must be in the specified form in order to trigger the ability. Ask another player to trigger any “Action” ability that player could trigger on their own turn.
+    1. [1.1] Player Turn (RR: “Player Turn”): Change form from hero to alter-ego, or from alter-ego to hero (may only be performed once each turn). Play an ally, upgrade, support, or player side scheme card from hand. Use their alter-ego's basic recovery (if in alter-ego form) or their hero's basic attack or thwart power (if in hero form). Use an ally card they control in play to attack an enemy or thwart a scheme. Trigger an “Action” ability on a card in play they control, an encounter card in play, any card in play with text that allows that player to trigger its action ability, an event card in their hand (by playing that event). If the action ability is preceded by “Hero” or “Alter-Ego”, the player must be in the specified form in order to trigger the ability. Ask another player to trigger any “Action” ability that player could trigger on their own turn.
         1. To change form, hover over your hero and use hotkey “F”.
         2. To discard a card, hover over the card and use hotkey “X”.
         3. To play a card, drag it from your hand to the play area.
@@ -85,11 +85,11 @@ You can move to the previous/next game step using the Up/Down arrow keys.
             2. (End of player phase) DragnCards will automatically ready all of your cards.
             3. (Villain phase 2.1) DragnCards will automatically place threat on the main scheme.
 3. [2.0] Villain Phase (RR: “Villain Phase”)
-    1. [2.1] Place the amount of threat indicated in the main scheme’s acceleration field onto that scheme. If any acceleration icons or tokens are active, additional threat equal to the number of such icons and tokens is also placed at this time.
+    1. [2.1] Place the amount of threat indicated in the main scheme's acceleration field onto that scheme. If any acceleration icons or tokens are active, additional threat equal to the number of such icons and tokens is also placed at this time.
         1. If you used hotkey “Shift + P” to end the player phase, DragnCards automated this step.
     2. [2.2] In player order, each player resolves the following:
         1. The villain activates against the player. (RR: “Activation”)
             1. If the identity is in hero form, the villain initiates an attack (RR: “Attack (Enemy Activation)”.
                 1. 
             2. If the identity is in alter-ego form, the villain initiates a scheme (RR: “Scheme (Enemy Activation”).
-        2. Each minion engaged with the player activates against them, in the order of that player’s choice.
+        2. Each minion engaged with the player activates against them, in the order of that player's choice.

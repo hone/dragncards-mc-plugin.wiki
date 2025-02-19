@@ -1,6 +1,4 @@
-# How to Play
-
-## Setup
+# Setup
 
 RR: "Appendix II: Setup".
 
@@ -57,8 +55,7 @@ RR: "Appendix II: Setup".
     1. You'll need to do these steps manually.
     2. Save the game with hotkey `Ctrl + S`.
 
-
-## Round Overview
+# Round Overview
 
 RR: “Overview: Round Overview”
 

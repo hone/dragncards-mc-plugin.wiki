@@ -1,6 +1,8 @@
 # How to Play
 
-## Setup (RR: “Appendix II: Setup”)
+## Setup
+
+RR: "Appendix II: Setup".
 
 1. **Select Identities.**
     1. For prebuilt starter decks, use `Menu > Load > Load prebuilt deck > Hero Precons`.
@@ -21,42 +23,45 @@
 6. **Shuffle Player Decks.**
     1. When loading a hero deck, this is done automatically by DragnCards.
     2. To shuffle manually, click the player deck's bar menu (<img src="https://upload.wikimedia.org/wikipedia/commons/1/1c/Octicons-three-bars.svg" width="10">) and choose `Shuffle`.
-7. Collect Tokens and Status Cards.
+7. **Collect Tokens and Status Cards.**
     1. In DragnCards, these are handled with Token Hotkeys.
-    2. To see a list of Token Hotkeys, and all other hotkeys, hold <tab>.
-8. Select Scenario.
+    2. To see a list of Token Hotkeys, and all other hotkeys, hold `<tab>`.
+8. **Select Scenario.**
     1. DragnCards can automate a lot of scenario and encounter deck building.
-    2. Go to View > Preferences and decide your default options.
-        1. Decide if you want to “Automatically Load Standard/Expert Sets”.
-            1. Customize which sets to load via the “Mode”, “Standard Set”, and “Expert Set” dropdowns.
-        2. Decide if you want to “Automatically Load Required Modular Sets”.
-        3. Decide if you want to “Automatically Load Recommended Modular Sets”.
-    3. To load a scenario, use Menu > Load > Load prebuilt deck.
-        1. “The Wrecking Crew”'s multi-villain setup is not possible within DragnCards.
-9. Set the Villain's Hit Points.
+    2. Go to `View > Preferences` and decide your default options.
+        1. Decide if you want to `Automatically Load Standard/Expert Sets`.
+            1. Customize which sets to load via the `Mode`, `Standard Set`, and `Expert Set` dropdowns.
+        2. Decide if you want to `Automatically Load Required Modular Sets`.
+        3. Decide if you want to `Automatically Load Recommended Modular Sets`.
+    3. To load a scenario, use `Menu > Load > Load` prebuilt deck.
+        1. "The Wrecking Crew"'s multi-villain setup is not possible within DragnCards.
+9. **Set the Villain's Hit Points.**
     1. This is automatically done by DragnCards after loading the scenario.
     2. Villain Hit Points are displayed next to the red circle in the top bar.
-10. Create the Encounter Deck.
-    1. Depending on player preferences (see “Select Scenario”, above), this might already be done.
-    2. If you've disabled any set loading, add them manually via Menu > Load > Load prebuilt deck.
-11. Put Setup Cards Into Play.
+10. **Create the Encounter Deck.**
+    1. Depending on player preferences (see **"Select Scenario"**, above), this might already be done.
+    2. If you've disabled automatic set loading, add them manually via `Menu > Load > Load` prebuilt deck.
+11. **Put Setup Cards Into Play.**
     1. ???
-12. Resolve Scenario Setup and When Revealed Abilities.
-    1. To flip a card, hover over it and use hotkey “F”.
-13. Campaign Setup.
-    1. To load campaign cards, use Menu > Load > Load prebuilt deck > Campaign.
-    2. To view the Campaign Deck, click the “CAM” button to the right of the log.
-14. Draw Cards.
-    1. Hotkey “Shift + D” to automatically draw up to hand size.
-15. Resolve Mulligans.
-    1. To discard a card, hover over it and use hotkey “X”.
-    2. Hotkey “Shift + D” to automatically draw up to hand size.
-16. Resolve Character Setup Abilities.
+12. **Resolve Scenario Setup and When Revealed Abilities.**
+    1. To flip a card, hover over it and use hotkey `F`.
+13. **Campaign Setup.**
+    1. To load campaign cards, use `Menu > Load > Load prebuilt deck > Campaign`.
+    2. To view the Campaign Deck, click the `CAM` button to the right of the log.
+14. **Draw Cards.**
+    1. Hotkey `Shift + D` to automatically draw up to hand size.
+15. **Resolve Mulligans.**
+    1. To discard a card, hover over it and use hotkey `X`.
+    2. Hotkey `Shift + D` to automatically draw up to hand size.
+16. **Resolve Character Setup Abilities.**
     1. You'll need to do these steps manually.
-    2. Save the game with hotkey “Ctrl + S”.
+    2. Save the game with hotkey `Ctrl + S`.
 
 
-Round Overview (RR: “Overview: Round Overview”)
+## Round Overview
+
+RR: “Overview: Round Overview”
+
 You can move to the previous/next game step using the Up/Down arrow keys.
 
 1. [0.0] Beginning of Round

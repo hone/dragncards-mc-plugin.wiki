@@ -121,6 +121,6 @@ encounter deck._
     7. **[2.7]** _Resolve any "when/after the [villain] phase ends" or "when/after the round ends" effects._
     8. Or, to automate parts of this process, use hotkey `Shift + V`.
        1. (Villain phase 2.5) DragnCards will automatically set the next first player.
-       3. (Player phase 2.0) DragnCards will automatically start the next round in the player phase.
+       3. (Player phase 1.1) DragnCards will automatically start the next round in the player phase.
 1. **[0.1] End of Round**
     1. This is a custom DragnCards game step that signals the end of the round.

@@ -68,18 +68,18 @@ You can move to the previous/next game step using the `Up` and `Down` arrow keys
 2. **[1.0] Player Phase (RR: "Player Phase")**
     1. **[1.1] Player Turn (RR: "Player Turn"):** _**Change form** from hero to alter-ego, or from alter-ego to hero (may only be performed once each turn). **Play** an ally, upgrade, support, or player side scheme card from hand. **Use** their alter-ego's basic recovery (if in alter-ego form) or their hero's basic attack or thwart power (if in hero form). **Use** an ally card they control in play to attack an enemy or thwart a scheme. **Trigger** an "**Action**" ability on a card in play they control, an encounter card in play, any card in play with text that allows that player to trigger its action ability, an event card in their hand (by playing that event). If the action ability is preceded by "Hero" or "Alter-Ego", the player must be in the specified form in order to trigger the ability. **Ask** another player to trigger any "Action" ability that player could trigger on their own turn._
         1. To **change form**, hover over your hero and use hotkey `F`.
-        2. To discard a card, hover over the card and use hotkey `X`.
+        2. To discard a card, hover over it and use hotkey `X`.
         3. To **play** a card, drag it from your hand to the play area.
         4. To exhaust and/or ready a card, use hotkey `A`.
         5. To ready a card only, use hotkey `R`.
         6. To see a list of Token Hotkeys, and all other hotkeys, hold `<tab>`.
     2. **[1.2] End of Player Phase (RR: "End of Player Phase")**
         1. _In player order, each player may discard any number of cards from their hand, and must discard down to their hand size if they have more cards than their hand size._
-            1. To discard a card, hover over a card and use hotkey `X`.
+            1. To discard a card, hover over it and use hotkey `X`.
         2. _Each player simultaneously draws up to their hand size._
-            1. Hotkey `Shift + D` to automatically draw up to hand size.
+            1. To automatically draw up to hand size, use hotkey `Shift + D`.
         3. _Each player simultaneously readies all of their cards._
-            1. Hotkey `Shift + R` to automatically ready all your cards.
+            1. To automatically ready all your cards, use hotkey `Shift + R`.
         4. _Any effects that last “until the end of the [player] phase” end._
         5. _Resolve any “when/after the [player] phase ends” effects._
         6. Or, to automate parts of this process, use hotkey `Shift + P`.
@@ -94,6 +94,13 @@ You can move to the previous/next game step using the `Up` and `Down` arrow keys
             1. _If the identity is in hero form, the villain initiates an attack (RR: "Attack (Enemy Activation)")._
                 1. `TODO`
             2. _If the identity is in alter-ego form, the villain initiates a scheme (RR: "Scheme (Enemy Activation)")._
-                1. `TODO`
+                1. _If a villain, or a minion with the villainous keyword, is scheming, give it one facedown boost card from the
+encounter deck._
+                    1. To give a facedown boost card from the encounter deck, use hotkey `B`.
+                2. _Resolve each of the scheming enemy’s boost cards, one at a time and in the order in which they were dealt, by doing the following: a. Flip the boost card faceup; b. Resolve any "Boost" abilities, indicated by the star icon in the boost area. (All other abilities on the boost card are ignored.); c. Increase the scheming enemy’s SCH value by one for each boost icon on the card; d. Discard the boost card; e. If the enemy has any boost cards remaining, repeat these steps with the next boost card._
+                    1. To flip a card, hover over it and use hotkey `F`.
+                    2. To discard a card, hover over it and use hotkey `X`.
+                3. _Place threat on the main scheme equal to the scheming enemy’s modified SCH value._
+                    1. To see a list of Token Hotkeys, and all other hotkeys, hold `<tab>`.
         2. _Each minion engaged with the player activates against them, in the order of that player's choice._
             1. `TODO`

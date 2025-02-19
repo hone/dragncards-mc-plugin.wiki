@@ -40,7 +40,7 @@ RR16: "Appendix II: Setup".
     1. Depending on player preferences (see **"Select Scenario"**, above), this might already be done.
     2. If you've disabled automatic set loading, add them manually via `Menu > Load > Load` prebuilt deck.
 11. **Put Setup Cards Into Play.**
-    1. ???
+    1. `TODO; Morbus doesn't know if this is automated yet.`
 12. **Resolve Scenario Setup and When Revealed Abilities.**
     1. To flip a card, hover over it and use hotkey `F`.
 13. **Campaign Setup.**
@@ -104,3 +104,5 @@ encounter deck._
                     1. To see a list of Token Hotkeys, and all other hotkeys, hold `<tab>`.
         2. _Each minion engaged with the player activates against them, in the order of that player's choice._
             1. `TODO`
+
+`TODO`

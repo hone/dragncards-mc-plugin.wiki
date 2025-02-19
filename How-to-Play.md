@@ -104,5 +104,12 @@ encounter deck._
                     1. To see a list of token hotkeys, and all other hotkeys, hold `<tab>`.
         2. _Each minion engaged with the player activates against them, in the order of that player's choice._
             1. `TODO`
-
-`TODO`
+    3. **[2.3]** _Deal one encounter card to each player. Deal one additional card for each hazard symbol on a card in play. These additional cards are dealt in player order._
+        1. To deal an encounter card facedown, use hotkey `E`.
+        2. You can also deal an encounter card faceup with hotkey `Shift-E`.
+        3. If there are multiple encounter decks...
+            1. To deal an encounter card from the second deck facedown, use hotkey `K`.
+            2. To deal an encounter card from the third deck facedown, use hotkey `L`.
+            3. You can deal these cards faceup with hotkeys `Shift-K` or `Shift-L`.
+    4. **[2.4]** _The first player reveals each of their encounter cards, one card at a time in the order in which they were dealt, resolving each card based on its card type. Each player repeats this process in player order, until no dealt encounter cards remain._
+        1. `TODO`

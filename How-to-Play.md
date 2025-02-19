@@ -22,8 +22,8 @@ RR16: "Appendix II: Setup".
     1. When loading a hero deck, this is done automatically by DragnCards.
     2. To shuffle manually, click the player deck's bar menu (<img src="https://upload.wikimedia.org/wikipedia/commons/1/1c/Octicons-three-bars.svg" width="10">) and choose `Shuffle`.
 7. **Collect Tokens and Status Cards.**
-    1. In DragnCards, these are handled with Token Hotkeys.
-    2. To see a list of Token Hotkeys, and all other hotkeys, hold `<tab>`.
+    1. In DragnCards, these are handled with token hotkeys.
+    2. To see a list of token hotkeys, and all other hotkeys, hold `<tab>`.
 8. **Select Scenario.**
     1. DragnCards can automate a lot of scenario and encounter deck building.
     2. Go to `View > Preferences` and decide your default options.
@@ -72,7 +72,7 @@ You can move to the previous/next game step using the `Up` and `Down` arrow keys
         3. To **play** a card, drag it from your hand to the play area.
         4. To exhaust and/or ready a card, use hotkey `A`.
         5. To ready a card only, use hotkey `R`.
-        6. To see a list of Token Hotkeys, and all other hotkeys, hold `<tab>`.
+        6. To see a list of token hotkeys, and all other hotkeys, hold `<tab>`.
     2. **[1.2] End of Player Phase (RR16: "End of Player Phase")**
         1. _In player order, each player may discard any number of cards from their hand, and must discard down to their hand size if they have more cards than their hand size._
             1. To discard a card, hover over it and use hotkey `X`.
@@ -101,7 +101,7 @@ encounter deck._
                     1. To flip a card, hover over it and use hotkey `F`.
                     2. To discard a card, hover over it and use hotkey `X`.
                 3. _Place threat on the main scheme equal to the scheming enemy’s modified SCH value._
-                    1. To see a list of Token Hotkeys, and all other hotkeys, hold `<tab>`.
+                    1. To see a list of token hotkeys, and all other hotkeys, hold `<tab>`.
         2. _Each minion engaged with the player activates against them, in the order of that player's choice._
             1. `TODO`
 

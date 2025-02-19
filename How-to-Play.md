@@ -76,6 +76,7 @@ You can move to the previous/next game step using the `Up` and `Down` arrow keys
     2. **[1.2] End of Player Phase (RR16: "End of Player Phase")**
         1. _In player order, each player may discard any number of cards from their hand, and must discard down to their hand size if they have more cards than their hand size._
             1. To discard a card, hover over it and use hotkey `X`.
+            2. Consider using `Shift + P` to automate the remaining steps.
         2. _Each player simultaneously draws up to their hand size._
             1. To automatically draw up to hand size, use hotkey `Shift + D`.
         3. _Each player simultaneously readies all of their cards._
@@ -115,6 +116,7 @@ encounter deck._
     4. **[2.4]** _The first player reveals each of their encounter cards, one card at a time in the order in which they were dealt, resolving each card based on its card type. Each player repeats this process in player order, until no dealt encounter cards remain._
         1. To flip a card, hover over it and use hotkey `F`.
         2. To discard a card, hover over it and use hotkey `X`.
+        3. Consider using `Shift + V` to automate the remaining steps.
     5. **[2.5]** _Pass the first player token to the next clockwise player._
         1. In the top bar, click the `1st` dropdown next to the username to change the first player.
     6. **[2.6]** _Any effects that last "until the end of the [villain] phase" or "until the end of the round" end._

@@ -52,7 +52,7 @@ RR16: "Appendix II: Setup".
     1. To discard a card, hover over it and use hotkey `X`.
     2. Hotkey `Shift + D` to automatically draw up to hand size.
 16. **Resolve Character Setup Abilities.**
-    1. You'll need to do these steps manually.
+    1. You will need to do these steps manually.
     2. Save the game with hotkey `Ctrl + S`.
 
 # Round Overview

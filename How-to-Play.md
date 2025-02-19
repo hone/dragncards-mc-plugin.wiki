@@ -116,7 +116,7 @@ encounter deck._
         1. To flip a card, hover over it and use hotkey `F`.
         2. To discard a card, hover over it and use hotkey `X`.
     5. **[2.5]** _Pass the first player token to the next clockwise player._
-        2. In the top bar, click the `1st` dropdown next to the username to change the first player.
+        1. In the top bar, click the `1st` dropdown next to the username to change the first player.
     6. **[2.6]** _Any effects that last "until the end of the [villain] phase" or "until the end of the round" end._
     7. **[2.7]** _Resolve any "when/after the [villain] phase ends" or "when/after the round ends" effects._
     8. Or, to automate parts of this process, use hotkey `Shift + V`.

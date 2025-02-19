@@ -1,25 +1,26 @@
 # How to Play
 
-Setup (RR: “Appendix II: Setup”)
-1. Select Identities.
-    1. For prebuilt starter decks, use Menu > Load > Load prebuilt deck > Hero Precons.
-    2. For custom decks from MarvelCDB, use Menu > Load > Load via URL.
+## Setup (RR: “Appendix II: Setup”)
+
+1. **Select Identities.**
+    1. For prebuilt starter decks, use `Menu > Load > Load prebuilt deck > Hero Precons`.
+    2. For custom decks from MarvelCDB, use `Menu > Load > Load via URL`.
     3. This will add the loaded hero’s obligation into the encounter deck.
-    4. Set the player count with Menu > Number of players. If you are multi-handing, you will alternate using the “Get Up” and “Sit” buttons in the top bar to simulate multiple players. For example, set the player count to 2 then, to load the second player’s hero deck, “Get Up” from the player 1 seat and “Sit” at the player 2 seat, then load a second hero deck as above.
-2. Set Hit Points.
+    4. Set the player count with `Menu > Number of players`. If you are multi-handing, you will alternate using the `Get Up` and `Sit` buttons in the top bar to simulate multiple players. For example, set the player count to 2 then, to load the second player’s hero deck, `Get Up` from the player 1 seat and `Sit` at the player 2 seat, then load a second hero deck as above.
+2. **Set Hit Points.**
     1. This is automatically done by DragnCards after loading your hero deck.
     2. Your hit points are represented as a number next to the red circle in the top bar.
-3. Select First Player.
+3. **Select First Player.**
     1. By default, DragnCards will set the first user in the game as the first player.
-    2. In the top bar, click the “1st” dropdown next to the username to change the first player.
-4. Set Aside Obligations.
+    2. In the top bar, click the `1st` dropdown next to the username to change the first player.
+4. **Set Aside Obligations.**
     1. When loading a hero deck, the obligation is automatically added to the encounter deck.
-5. Set Aside Nemesis Sets.
+5. **Set Aside Nemesis Sets.**
     1. When loading a hero deck, the nemesis set is automatically set aside.
-    2. To view this area, click the “NEM” button to the right of the log.
-6. Shuffle Player Decks.
+    2. To view this area, click the `NEM` button to the right of the log.
+6. **Shuffle Player Decks.**
     1. When loading a hero deck, this is done automatically by DragnCards.
-    2. To shuffle manually, click the player deck’s bars menu and choose “Shuffle”.
+    2. To shuffle manually, click the player deck’s bars menu and choose `Shuffle`.
 7. Collect Tokens and Status Cards.
     1. In DragnCards, these are handled with Token Hotkeys.
     2. To see a list of Token Hotkeys, and all other hotkeys, hold <tab>.

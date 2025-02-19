@@ -116,10 +116,11 @@ encounter deck._
         1. To flip a card, hover over it and use hotkey `F`.
         2. To discard a card, hover over it and use hotkey `X`.
     5. **[2.5]** _Pass the first player token to the next clockwise player._
-        1. If you use hotkey `Shift + V` to end the villain phase, DragnCards will automate this step.
-        2. Otherwise, in the top bar, click the `1st` dropdown next to the username to change the first player.
+        2. In the top bar, click the `1st` dropdown next to the username to change the first player.
     6. **[2.6]** _Any effects that last "until the end of the [villain] phase" or "until the end of the round" end._
     7. **[2.7]** _Resolve any "when/after the [villain] phase ends" or "when/after the round ends" effects._
-    8. To set the next first player, end the villain phase, and start the next round, use hotkey `Shift-V`.
+    8. Or, to automate parts of this process, use hotkey `Shift + V`.
+       1. (Villain phase 2.5) DragnCards will automatically set the next first player.
+       3. (Player phase 2.0) DragnCards will automatically start the next round in the player phase.
 1. **[0.1] End of Round**
     1. This is a custom DragnCards game step that signals the end of the round.

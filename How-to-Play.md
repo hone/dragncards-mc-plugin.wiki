@@ -130,7 +130,7 @@ player defends, the defending player becomes the target player for this attack._
     4. **[2.4]** _The first player reveals each of their encounter cards, one card at a time in the order in which they were dealt, resolving each card based on its card type. Each player repeats this process in player order, until no dealt encounter cards remain._
         1. To flip a card, hover over it and use hotkey `F`.
         2. To discard a card, hover over it and use hotkey `X`.
-        3. If _Shadow of the Past_ is revealed, use hotkey `Shift + S` to put the nemesis cards into play.
+        3. If _Shadow of the Past_ is revealed, use hotkey `Shift + S` to automate the nemesis steps.
         4. Consider using `Shift + V` to automate the remaining steps.
     5. **[2.5]** _Pass the first player token to the next clockwise player._
         1. In the top bar, click the `1st` dropdown next to the username to change the first player.

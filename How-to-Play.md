@@ -90,7 +90,7 @@ You can move to the previous/next game step using the `Up` and `Down` arrow keys
 3. **[2.0] Villain Phase (RR16: "Villain Phase")**
     1. **[2.1]** _Place the amount of threat indicated in the main scheme's acceleration field onto that scheme. If any acceleration icons or tokens are active, additional threat equal to the number of such icons and tokens is also placed at this time._
         1. If you used hotkey `Shift + P` to end the player phase, DragnCards automated this step.
-        2. Acceleration icons are NOT handled automatically; you will need to place these manually.
+        2. Acceleration icons are NOT accounted for with `Shift + P`; you will need to place these manually.
     2. **[2.2]** _In player order, each player resolves the following:_
         1. _The villain activates against the player. (RR16: "Activation")_
             1. _If the identity is in hero form, the villain initiates an attack (RR16: "Attack (Enemy Activation)")._

@@ -121,12 +121,13 @@ player defends, the defending player becomes the target player for this attack._
             1. `TODO`
     3. **[2.3]** _Deal one encounter card to each player. Deal one additional card for each hazard symbol on a card in play. These additional cards are dealt in player order._
         1. To deal an encounter card facedown, use hotkey `E`.
-        2. To deal an encounter card faceup, use hotkey `Shift-E`.
+        2. To deal an encounter card faceup, use hotkey `Shift + E`.
         3. If there are multiple encounter decks...
             1. To deal an encounter card from the second deck facedown, use hotkey `K`.
             2. To deal an encounter card from the third deck facedown, use hotkey `L`.
-            3. To deal these cards faceup, use hotkeys `Shift-K` or `Shift-L`.
+            3. To deal these cards faceup, use hotkeys `Shift + K` or `Shift + L`.
         4. If you are multi-handing, you will need to `Sit` in each seat before dealing an encounter card to a player.
+        5. If _Shadow of the Past_ is revealed, use hotkey `Shift + S` to put the nemesis cards into play.
     4. **[2.4]** _The first player reveals each of their encounter cards, one card at a time in the order in which they were dealt, resolving each card based on its card type. Each player repeats this process in player order, until no dealt encounter cards remain._
         1. To flip a card, hover over it and use hotkey `F`.
         2. To discard a card, hover over it and use hotkey `X`.

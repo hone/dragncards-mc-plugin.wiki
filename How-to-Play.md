@@ -57,7 +57,7 @@ RR16: "Appendix II: Setup".
 
 # Round Overview
 
-RR16: “Overview: Round Overview”
+RR16: "Overview: Round Overview"
 
 You can move to the previous/next game step using the `Up` and `Down` arrow keys.
 
@@ -87,21 +87,35 @@ You can move to the previous/next game step using the `Up` and `Down` arrow keys
             1. (End of player phase) DragnCards will automatically draw up to hand size.
             2. (End of player phase) DragnCards will automatically ready all of your cards.
             3. (Villain phase 2.1) DragnCards will automatically place threat on the main scheme.
-3. **[2.0] Villain Phase (RR16: “Villain Phase”)**
+3. **[2.0] Villain Phase (RR16: "Villain Phase")**
     1. **[2.1]** _Place the amount of threat indicated in the main scheme's acceleration field onto that scheme. If any acceleration icons or tokens are active, additional threat equal to the number of such icons and tokens is also placed at this time._
         1. If you used hotkey `Shift + P` to end the player phase, DragnCards automated this step.
     2. **[2.2]** _In player order, each player resolves the following:_
         1. _The villain activates against the player. (RR16: "Activation")_
             1. _If the identity is in hero form, the villain initiates an attack (RR16: "Attack (Enemy Activation)")._
-                1. `TODO`
-            2. _If the identity is in alter-ego form, the villain initiates a scheme (RR16: "Scheme (Enemy Activation)")._
-                1. _If a villain, or a minion with the villainous keyword, is scheming, give it one facedown boost card from the
-encounter deck._
+                1. _If a villain ... is attacking, give it one facedown boost card from the encounter deck._
                     1. To give a facedown boost card from the encounter deck, use hotkey `B`.
-                2. _Resolve each of the scheming enemy’s boost cards, one at a time and in the order in which they were dealt, by doing the following: a. Flip the boost card faceup; b. Resolve any "Boost" abilities, indicated by the star icon in the boost area. (All other abilities on the boost card are ignored.); c. Increase the scheming enemy’s SCH value by one for each boost icon on the card; d. Discard the boost card; e. If the enemy has any boost cards remaining, repeat these steps with the next boost card._
+                2. _If a player wishes to defend, that player exhausts a hero or ally as the defender. If a player other than the target
+player defends, the defending player becomes the target player for this attack._
+                    1. To exhaust and/or ready a card, use hotkey `A`.
+                3. _Resolve each of the attacking enemy's boost cards, one at a time and in the order in which they were dealt, by doing the following: a. Flip the boost card faceup; b. Resolve any "**Boost**" abilities, indicated by the star icon in the boost area. (All other abilities on the boost card are ignored.); c. Increase the attacking enemy's ATK value by one for each boost icon on the card; d. Discard the boost card; e. If the enemy has any boost cards remaining, repeat these steps with the next boost card._
                     1. To flip a card, hover over it and use hotkey `F`.
                     2. To discard a card, hover over it and use hotkey `X`.
-                3. _Place threat on the main scheme equal to the scheming enemy’s modified SCH value._
+                4. _Deal damage from the attack equal to the attacking enemy's modified ATK value, based on the following:_
+                    1. _If a **hero makes a basic defense against the attack**, the amount of damage dealt is reduced by that hero's DEF value, and the remaining damage from the attack is dealt to that hero. The defending hero is considered to have been attacked. If a hero with a tough status makes a basic defense, the damage is first reduced by that hero's DEF value. If the damage is reduced to 0, the hero keeps their tough status._
+                    2. _If an **ally defends** against the attack, all damage from the attack is dealt to the ally. (If the ally is defeated by the attack, additional damage does not carry over to the identity.) The defending ally is considered to have been attacked. If the defending ally leaves play prior to damage from the attack being dealt, the attack is considered to have no character defending._
+                    3. _If **no character defends** against the attack, the attack is considered undefended. All damage from the attack is dealt to the character targeted by the attack. The targeted character is considered to have been attacked._
+                5. _The attack finishes resolving and the following types of abilities trigger in order: a. The retaliate X keyword (if the attacked character was not defeated);  b. Forced abilities with the following triggers (in any order): "after [character] attacks [and damages/defeats] [you/an ally]...",  "after [character] is attacked...", "after [character] defends [and takes no damage]..."; c. Non-forced abilities with the triggers listed above._
+                6. _These rules also apply to enemy attacks:_
+                    1. _Interrupts that trigger "when [villain name] attacks" have the same timing as interrupts that trigger "when the villain initiates an attack."_
+                    2. _If an enemy attack ends before damage is dealt, abilities that trigger after a character defends an attack resolve, but abilities that trigger after an enemy attacks do not._
+            2. _If the identity is in alter-ego form, the villain initiates a scheme (RR16: "Scheme (Enemy Activation)")._
+                1. _If a villain ... is scheming, give it one facedown boost card from the encounter deck._
+                    1. To give a facedown boost card from the encounter deck, use hotkey `B`.
+                2. _Resolve each of the scheming enemy's boost cards, one at a time and in the order in which they were dealt, by doing the following: a. Flip the boost card faceup; b. Resolve any "Boost" abilities, indicated by the star icon in the boost area. (All other abilities on the boost card are ignored.); c. Increase the scheming enemy's SCH value by one for each boost icon on the card; d. Discard the boost card; e. If the enemy has any boost cards remaining, repeat these steps with the next boost card._
+                    1. To flip a card, hover over it and use hotkey `F`.
+                    2. To discard a card, hover over it and use hotkey `X`.
+                3. _Place threat on the main scheme equal to the scheming enemy's modified SCH value._
                     1. To see a list of token hotkeys, and all other hotkeys, hold `<tab>`.
         2. _Each minion engaged with the player activates against them, in the order of that player's choice._
             1. `TODO`
